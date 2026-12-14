@@ -458,6 +458,23 @@ footer small{opacity:.75}
 .tour-tip .st{font-size:10.5px!important}
 .tour-tip button{min-height:34px!important;font-size:13px!important;padding:0 11px!important}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '29430357193253833');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=29430357193253833&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 <header class="top">
@@ -600,6 +617,8 @@ footer small{opacity:.75}
 <script>
 (function(){
 "use strict";
+try{var _q=new URLSearchParams(location.search);if(_q.get("utm_source")){localStorage.setItem("sp_src",[_q.get("utm_source"),_q.get("utm_medium"),_q.get("utm_content")].filter(Boolean).join("/"));}}catch(e){}
+function spTrack(ev,data,opt){try{if(window.fbq)fbq("track",ev,data||{},opt||{});}catch(e){}}
 var IMG = {"bauble": "img/bauble.webp?v=84ac5e2a", "choctarts": "img/choctarts.webp?v=a0496dfa", "coconutice": "img/coconutice.webp?v=825f6e0c", "coconuttarts": "img/coconuttarts.webp?v=e6c4a260", "cookies_mix": "img/cookies_mix.webp?v=e3e3556e", "cookies_reindeer": "img/cookies_reindeer.webp?v=43ca4ce7", "cookies_tree": "img/cookies_tree.webp?v=f282027b", "guava": "img/guava.webp?v=b4ee02db", "kulkuls": "img/kulkuls.webp?v=13d46411", "logo_color": "img/logo_color.webp?v=d792e80c", "logo_color_whitetext": "img/logo_color_whitetext.webp?v=3e7745c7", "marzipan": "img/marzipan.webp?v=7d690b72", "milkcream": "img/milkcream.webp?v=3c635063", "nevries_rose": "img/nevries_rose.webp?v=d3a0a4ca", "reindeer": "img/reindeer.webp?v=dfce2591", "rumsquare": "img/rumsquare.webp?v=8fed53cc", "sweets_mix": "img/sweets_mix.webp?v=5456ed5c", "bow": "img/bow.webp?v=3344814b", "s_neureos": "img/s_neureos.webp?v=f58e66d0", "s_guava": "img/s_guava.webp?v=69e7bc7c", "p_marzipan": "img/p_marzipan.webp?v=b910f84f", "p_snowflake": "img/p_snowflake.webp?v=baaf44f7", "p_kulkul": "img/p_kulkul.webp?v=a521b335", "s_shank": "img/s_shank.webp?v=4e01757c", "p_cice": "img/p_cice.webp?v=47568056", "p_nankhatai": "img/p_nankhatai.webp?v=35e5ee82", "s_rose": "img/s_rose.webp?v=e475da9b", "rebecca_plate_m": "img/rebecca_plate_m.webp?v=6fa5d8ff", "p_milkcream": "img/p_milkcream.webp?v=b4cf9032", "p_santa": "img/p_santa.webp?v=351365d1", "p_guava": "img/p_guava.webp?v=48c10615", "p_bombs": "img/p_bombs.webp?v=f5dc288d", "p_neureos": "img/p_neureos.webp?v=83caf044", "s_kulkul": "img/s_kulkul.webp?v=214fe2b4", "s_bombs": "img/s_bombs.webp?v=3568cfed", "s_marzipan": "img/s_marzipan.webp?v=096c3cde", "p_datewal": "img/p_datewal.webp?v=e6025672", "s_datewal": "img/s_datewal.webp?v=48c4ca97", "rebecca_plate": "img/rebecca_plate.webp?v=ea3763d3", "s_baath": "img/s_baath.webp?v=5499f3bf", "p_baath": "img/p_baath.webp?v=b31ac2b7", "p_shank": "img/p_shank.webp?v=be270e27", "p_macarons": "img/p_macarons.webp?v=c8511ffd", "p_reindeer": "img/p_reindeer.webp?v=a6073b8f", "chef_smile": "img/chef_smile.webp?v=aedbf302", "p_tree": "img/p_tree.webp?v=8b1e6e91", "p_ginger": "img/p_ginger.webp?v=af2b651a", "s_cice": "img/s_cice.webp?v=ed635c3d", "p_rumcake": "img/p_rumcake.webp?v=50a5fcb5", "p_rose": "img/p_rose.webp?v=c6c130df", "chef_table": "img/chef_table.webp?v=efad1b4a", "p_cotart": "img/p_cotart.webp?v=0e6318df", "chef_face": "img/chef_face.webp?v=04d43a50", "s_milkcream": "img/s_milkcream.webp?v=458933fc", "s_nankhatai": "img/s_nankhatai.webp?v=1387287b"};
 var WA = "918087800535";
 var CFG = {closeAt:"2099-12-31T23:59:59+05:30", firstDeliveryDate:"2026-12-20", lastDeliveryDate:"2026-12-24", upiId:"rebeccacorda14-3@okaxis", upiName:"Rebecca Corda", soldOut:[], fullDates:[], pickupInfo:"Pickup address and timings will be shared on WhatsApp."};
@@ -755,7 +774,7 @@ function toast(msg, undo){
 function setQty(id, q){
   var prev = cart[id] ? {qty:cart[id].qty, note:cart[id].note} : null;
   if(q <= 0){ delete cart[id]; if(prev) toast(byId[id].name + " removed", function(){ cart[id] = prev; save(); sync(); }); }
-  else cart[id] = {qty:q, note: cart[id] ? cart[id].note : ""};
+  else { if(!prev || q > prev.qty) spTrack("AddToCart",{content_ids:[id],content_name:byId[id].name,content_type:"product",value:byId[id].price,currency:"INR"}); cart[id] = {qty:q, note: cart[id] ? cart[id].note : ""}; }
   save(); sync();
 }
 function sync(){
@@ -781,7 +800,7 @@ function closeInside(){ $("ins").classList.remove("on"); $("ins").setAttribute("
 
 /* ---------- checkout ---------- */
 var sheetFocus = null;
-function openSheet(){ $("toast").classList.remove("on"); sheetFocus = document.activeElement; step = lastOrder ? 4 : 1; render();
+function openSheet(){ if(!lastOrder && count()>0) spTrack("InitiateCheckout",{value:subtotal(),currency:"INR",num_items:count()}); $("toast").classList.remove("on"); sheetFocus = document.activeElement; step = lastOrder ? 4 : 1; render();
   $("sheet").classList.add("on"); $("sheet").setAttribute("aria-hidden","false"); $("scrim").classList.add("on"); $("cbar").setAttribute("data-show","false");
   document.body.style.overflow = "hidden"; setTimeout(function(){ $("sClose").focus(); }, 60); }
 function closeSheet(){ $("sheet").classList.remove("on"); $("sheet").setAttribute("aria-hidden","true"); $("scrim").classList.remove("on"); document.body.style.overflow = "";
@@ -911,7 +930,7 @@ function buildMsg(id, items, total){
      dl ? "Delivery: " + form.addr + ", " + form.area + (form.landmark?" (near "+form.landmark+")":"") + ". Please confirm the delivery charge." : "Pickup",
      "Date: " + niceDate(form.date) + " · " + form.slot, "Name: " + form.cname + " · " + form.cphone,
      "Payment: not paid yet, please share payment details",
-     form.notes ? "Notes: " + form.notes : ""]).filter(Boolean).join("\n");
+     form.notes ? "Notes: " + form.notes : "", (function(){try{var r=localStorage.getItem("sp_src");return r?"Ref: "+r:"";}catch(e){return "";}})()]).filter(Boolean).join("\n");
 }
 var placing = false;
 function place(){
@@ -933,7 +952,8 @@ function place(){
     cart = {}; var keep = {cname:form.cname, cphone:form.cphone, mode:form.mode, addr:form.addr, area:form.area, landmark:form.landmark}; form = keep; save();
     var autoWA = true;
     step = 4; render(); $("cartN").textContent = "0"; refresh();
-    if(autoWA) location.href = "https://wa.me/"+WA+"?text="+encodeURIComponent(lastOrder.msg);
+    spTrack("Purchase",{value:total,currency:"INR",content_ids:items.map(function(i){return i.id;}),content_type:"product",num_items:items.length},{eventID:String(id)});
+    if(autoWA) setTimeout(function(){ location.href = "https://wa.me/"+WA+"?text="+encodeURIComponent(lastOrder.msg); }, 600);
   }
   function fail(msg){
     placing = false; btn.disabled = false; btn.textContent = "Try again";
