@@ -180,7 +180,7 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.08;text-wrap:balance;
 .tag.rum{background:var(--burg);color:#fff}
 .tag.pers{background:var(--gold);color:#fff}
 .soldout{font-size:13px;font-weight:700;color:var(--ink-2);background:var(--cream-2);padding:8px 12px;border-radius:999px}
-.card.out .ph,.card.out .noph{filter:grayscale(.7);opacity:.7}
+.card.out{position:relative}.card .sostamp{position:absolute;left:0;right:0;top:0;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;pointer-events:none;z-index:2}.card .sostamp b{font:800 clamp(17px,5vw,26px)/1 Inter,system-ui,sans-serif;letter-spacing:.05em;white-space:nowrap;color:#fff;background:rgba(110,20,35,.92);padding:8px 12px;border:2.5px solid #fff;border-radius:10px;transform:rotate(-10deg);box-shadow:0 6px 18px rgba(0,0,0,.35)}
 
 /* about & info */
 .about{padding-block:20px 30px}
@@ -735,7 +735,7 @@ function tagFor(it){
   return "";
 }
 function card(it){
-  return '<article class="card'+(isOut(it.id)?' out':'')+'">'+media(it,"ph")+tagFor(it)+'<div class="body"><div class="name">'+esc(it.name)+'</div>'+(it.unit?'<div class="unit">('+esc(it.unit)+')</div>':'')+(it.personal?'<div class="unit">Name added at checkout</div>':'')+'<div class="foot"><div class="price num">'+it.label+'</div><div data-ctl="'+it.id+'">'+ctl(it)+'</div></div></div></article>';
+  return '<article class="card'+(isOut(it.id)?' out':'')+'">'+media(it,"ph")+(isOut(it.id)?'<div class="sostamp" aria-hidden="true"><b>SOLD OUT</b></div>':'')+tagFor(it)+'<div class="body"><div class="name">'+esc(it.name)+'</div>'+(it.unit?'<div class="unit">('+esc(it.unit)+')</div>':'')+(it.personal?'<div class="unit">Name added at checkout</div>':'')+'<div class="foot"><div class="price num">'+it.label+'</div><div data-ctl="'+it.id+'">'+ctl(it)+'</div></div></div></article>';
 }
 function hcard(it){
   return '<article class="hcard"><img class="minibow" src="'+IMG.bow+'" alt="" aria-hidden="true">'+'<img class="ph" src="'+IMG[it.img]+'" alt="'+esc(it.name)+'" loading="lazy" width="405" height="304"><div class="info"><h3>'+esc(it.name)+'</h3><div class="price num">'+it.label+'</div><div class="row"><button class="inside" type="button" data-inside="'+it.id+'">What\'s inside</button><div data-ctl="'+it.id+'">'+ctl(it)+'</div></div></div></article>';
